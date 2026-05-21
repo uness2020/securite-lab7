@@ -1,0 +1,3 @@
+[submodule "MobSF"]
+	path = MobSF
+	url = https://github.com/MobSF/Mobile-Security-Framework-MobSF.git
